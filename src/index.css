@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+
+*{
+
+     font-family: "Playfair Display", serif;
+}
